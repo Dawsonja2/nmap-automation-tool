@@ -1,4 +1,14 @@
 import nmap
+from parser import parse_results
+from report import generate_report
+
+target = input("Enter target IP: ")
+
+scan = run_scan(target)
+
+results = parse_results(scan)
+
+generate_report(results)
 
 #run scan function
 #passes in a target IP address as the argument
