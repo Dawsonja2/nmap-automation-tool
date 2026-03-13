@@ -24,7 +24,7 @@ def main():
       print("Usage: python scanner.py 127.0.0.1")
       sys.exit(1)
 
-    target = sys.argc[1]
+    target = sys.argv[1]
     scan = run_scan(target)
 
     results = parse_results(scan)
