@@ -4,5 +4,7 @@ stages:
 python-test:
   image: python:3.11
   script:
+    - apt-get update
+    - apt-get install -y nmap
     - pip install -r requirements.txt
     - python scanner.py 127.0.0.1
