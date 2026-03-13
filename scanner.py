@@ -1,4 +1,5 @@
 import nmap
+import sys
 from parser import parse_results
 from report import generate_report
 
@@ -18,8 +19,12 @@ def run_scan(target):
     return scanner
 
 def main():
-    target = input("Enter target IP: ")
 
+    if len(sys.argv) < 2:
+      print("Usage: python scanner.py 127.0.0.1")
+      sys.exit(1)
+
+    target = sys.argc[1]
     scan = run_scan(target)
 
     results = parse_results(scan)

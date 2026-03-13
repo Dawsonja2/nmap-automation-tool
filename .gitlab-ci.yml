@@ -5,4 +5,4 @@ python-test:
   image: python:3.11
   script:
     - pip install -r requirements.txt
-    - python scanner.py
+    - python scanner.py 127.0.0.1
